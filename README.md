@@ -1,6 +1,6 @@
-# Web Project
+# Portfolio Website
 
-New web project template
+Personal portfolio website
 
 **Setup:**
 
