@@ -14,7 +14,8 @@ body {
 h1,
 h2,
 ul,
-p {
+p,
+footer {
     text-align: center;
     margin: 1em auto;
     max-width: 70vw;
