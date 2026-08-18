@@ -12,6 +12,8 @@ body {
 }
 
 h1,
+h2,
+ul,
 p {
     text-align: center;
     margin: 1em auto;
