@@ -1,3 +1,13 @@
+/* GLOBAL */
+
+:root {
+    /* Colours */
+    --background_color: #080d14;
+    --foreground_color: #e6f7ff;
+    --muted_color: #7f9aaa;
+    --accent_color: #00d9ff;
+}
+
 *,
 *::before,
 *::after {
@@ -8,29 +18,70 @@
 
 body {
     font-size: 20px;
-    background-color: lightgrey;
+    background-color: var(--background_color);
+    color: var(--foreground_color);
     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
-li {
-    list-style: none;
+/* HEADER */
+
+.header {
+    border-bottom: 2px solid var(--accent_color);
+    padding: 2rem 10vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-footer {
-    border-top: 1px solid black;
-    text-align: center;
-    justify-self: flex-end;
+.header > .contact-div > .list {
+    display: flex;
+    gap: 2rem;
 }
+
+/* MAIN */
 
 .main {
+    margin: 2rem 10vw;
+    flex-grow: 1;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     align-items: stretch;
 }
 
+.main-heading,
+.section-heading {
+    color: var(--accent_color);
+}
+
+/* SECTIONS */
+
 .section {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.section-heading {
+    margin-bottom: 1rem;
+}
+
+.list {
+    list-style: none;
+}
+
+.link {
+    color: var(--muted_color);
+}
+
+/* FOOTER */
+
+.footer {
+    border-top: 1px solid var(--foreground_color);
     text-align: center;
-    margin: 1em auto;
-    max-width: 70vw;
+    padding: 1rem;
 }
