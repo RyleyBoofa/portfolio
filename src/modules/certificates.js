@@ -29,7 +29,7 @@ export class Certificates {
     ];
     
     static #certsList = document.querySelector("#certs-list");
-    static #certs = this.#certsList.querySelectorAll(".list-item");
+    static #certs = this.#certsList.querySelectorAll(".list-item-card");
 
     static init() {
         for (let i = 0; i < this.#certs.length; i++) {

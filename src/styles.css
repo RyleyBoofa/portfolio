@@ -33,6 +33,10 @@ button {
     color: inherit
 }
 
+ul {
+    list-style: none;
+}
+
 /* HIDDEN */
 
 .hidden {
@@ -49,9 +53,11 @@ button {
     align-items: center;
 }
 
-.header > .contact-div > .list {
-    display: flex;
-    gap: 2rem;
+/* HEADINGS */
+
+.main-heading,
+.section-heading {
+    color: var(--accent_color);
 }
 
 /* MAIN */
@@ -64,11 +70,6 @@ button {
     justify-content: space-between;
     align-items: stretch;
     gap: 2rem;
-}
-
-.main-heading,
-.section-heading {
-    color: var(--accent_color);
 }
 
 /* SECTIONS */
@@ -84,27 +85,28 @@ button {
     margin-bottom: 1rem;
 }
 
-.link {
-    color: var(--foreground_color);
-    text-decoration: none;
-}
-
 /* LISTS */
 
-.list,
-.sub-list {
-    list-style: none;
+.list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.list-item-card {
+    flex: 1 0 45%;
+    outline: 1px solid var(--muted_color);
+    padding: 1rem;
+    text-align: center;
+    border-radius: 0.25em;
 }
 
 .sub-list,
 .list-item-content {
-    margin: 0.5em 0;
-}
-
-.sub-list-item,
-.list-item-content {
     color: var(--muted_color);
     font-size: 0.8em;
+    margin: 0.5em 0;
 }
 
 .list-item-button {
@@ -129,52 +131,11 @@ button {
 /* SKILLS */
 
 #skills-list {
-    display: flex;
     justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 2rem;
 }
 
-#skills-list > .list-item {
+#skills-list > .list-item-card {
     flex: 1 0 30%;
-    outline: 1px solid var(--muted_color);
-    padding: 1rem;
-    text-align: center;
-    border-radius: 0.25em;
-}
-
-/* PROJECTS */
-
-#projects-list {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 2rem;
-}
-
-#projects-list > .list-item {
-    flex: 1 0 45%;
-    outline: 1px solid var(--muted_color);
-    padding: 1rem;
-    text-align: center;
-    border-radius: 0.25em;
-}
-
-/* CERTS */
-
-#certs-list {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 2rem;
-}
-
-#certs-list > .list-item {
-    flex: 1 0 45%;
-    outline: 1px solid var(--muted_color);
-    padding: 1rem;
-    text-align: center;
-    border-radius: 0.25em;
 }
 
 /* IMAGES */
