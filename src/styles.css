@@ -26,6 +26,13 @@ body {
     justify-content: space-between;
 }
 
+button {
+    background: inherit;
+    border: inherit;
+    font: inherit;
+    color: inherit
+}
+
 /* HEADER */
 
 .header {
@@ -83,13 +90,25 @@ body {
     list-style: none;
 }
 
-.sub-list {
+.sub-list,
+.list-item-content {
     margin: 0.5em 0;
 }
 
-.sub-list-item {
+.sub-list-item,
+.list-item-content {
     color: var(--muted_color);
     font-size: 0.8em;
+}
+
+.list-item-button {
+    margin: 0.5em;
+}
+
+.list-item-button:hover {
+    color: var(--accent_color);
+    text-shadow: 0 0 1px var(--accent_color);
+    transition: 0.2s ease-in-out;
 }
 
 /* FOOTER */
@@ -117,13 +136,6 @@ body {
     border-radius: 0.25em;
 }
 
-#skills-list > .list-item:hover {
-    outline: 1px solid var(--accent_color);
-    box-shadow: 0 0 0.5em 0.1em var(--accent_color);
-    transform: translateY(-0.1em);
-    transition: 0.2s ease-in-out;
-}
-
 /* PROJECTS */
 
 #projects-list {
@@ -141,13 +153,6 @@ body {
     border-radius: 0.25em;
 }
 
-#projects-list > .list-item:hover {
-    outline: 1px solid var(--accent_color);
-    box-shadow: 0 0 0.5em 0.1em var(--accent_color);
-    transform: translateY(-0.1em);
-    transition: 0.2s ease-in-out;
-}
-
 /* CERTS */
 
 #certs-list {
@@ -159,15 +164,10 @@ body {
 
 #certs-list > .list-item {
     flex: 1 0 45%;
+    display: flex;
+    flex-direction: column;
     outline: 1px solid var(--muted_color);
     padding: 1rem;
     text-align: center;
     border-radius: 0.25em;
-}
-
-#certs-list > .list-item:hover {
-    outline: 1px solid var(--accent_color);
-    box-shadow: 0 0 0.5em 0.1em var(--accent_color);
-    transform: translateY(-0.1em);
-    transition: 0.2s ease-in-out;
 }
