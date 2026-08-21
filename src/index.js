@@ -1,3 +1,7 @@
+import { Projects } from "./modules/projects";
+import { Certificates } from "./modules/certificates";
+
 import "./styles.css";
 
-console.log("Hello, World!");
+Projects.init();
+Certificates.init();
