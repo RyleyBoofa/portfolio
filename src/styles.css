@@ -26,11 +26,13 @@ body {
     justify-content: space-between;
 }
 
+a,
 button {
     background: inherit;
     border: inherit;
     font: inherit;
-    color: inherit
+    color: inherit;
+    text-decoration: none;
 }
 
 ul {
@@ -110,6 +112,7 @@ ul {
 }
 
 .list-item-button {
+    display: inline-block;
     margin: 0.5em;
 }
 

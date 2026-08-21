@@ -37,12 +37,12 @@ export class Certificates {
             
             const button = element.querySelector(".list-item-button");
             button.addEventListener("click", () => {
-                this.#handleCertClick(element, button);
+                this.#handleClickEvent(element, button);
             });
         }
     }
 
-    static #handleCertClick(cert, button) {
+    static #handleClickEvent(cert, button) {
         const img = cert.querySelector(".img-container > img");
 
         if (img) {
@@ -56,7 +56,7 @@ export class Certificates {
         const img = document.createElement("img");
 
         const name = button.id.split("-")[0];
-        const certObj = this.#certObjs.find(_ => _.name === name);
+        const certObj = this.#certObjs.find(obj => obj.name === name);
         
         img.src = certObj.imgSrc;
         img.alt = certObj.imgAlt;
