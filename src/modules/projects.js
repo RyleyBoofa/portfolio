@@ -1,3 +1,6 @@
+import proxmoxImg from "../../assets/images/dashboard.png";
+import directoryImg from "../../assets/images/active-directory.png"
+
 export class Projects {
 
     static #projectObjs = [
@@ -10,17 +13,21 @@ export class Projects {
                 "Docker-hosted services managed by Docker Compose",
                 "HTTPS reverse proxy and secure remote administration"
             ],
+            imgSrc: proxmoxImg,
+            imgAlt: "Proxmox homelab dashboard screenshot",
             repo: "https://github.com/ryleyboofa/proxmox-homelab"
         },
         {
             name: "directory",
-            tech: ["Windows Server", "Active Directory Domain Controller", "Windows 11 Domain Clients", "Group Policy"],
+            tech: ["Windows Server", "Active Directory", "Windows 11 Domain Clients", "Group Policy"],
             feat: [
                 "Domain User and Group management",
                 "Group Policy Objects (GPOs)",
                 "New user creation Powershell scripting",
                 "Domain account security configurations"
             ],
+            imgSrc: directoryImg,
+            imgAlt: "Active Directory PLACEHOLDER image",
             repo: "https://github.com/ryleyboofa" /* Update once AD repo exists */
         }
     ];
@@ -56,12 +63,17 @@ export class Projects {
         const name = button.id.split("-")[0];
         const projObj = this.#projectObjs.find(obj => obj.name === name);
 
-        this.#createTechList(content, projObj);
-        this.#createFeatsList(content, projObj);
+        const details = document.createElement("div");
+        details.classList.add("project-details");
+
+        this.#createTechList(details, projObj);
+        this.#createFeatsList(details, projObj);
+        content.appendChild(details);
         
         const container = proj.querySelector(".project-container");
         container.appendChild(content);
 
+        this.#createImage(content, projObj);
         this.#createGitLink(proj, projObj);
 
         for (let i = 0; i < this.#projects.length; i++) {
@@ -78,10 +90,11 @@ export class Projects {
     static #createTechList(content, projObj) {
         const techs = document.createElement("p");
         techs.classList.add("list-item-name");
-        techs.textContent = "Technologies:";
+        techs.textContent = "Technologies";
 
         const techsList = document.createElement("ul");
         techsList.classList.add("sub-list");
+        techsList.classList.add("techs-list");
 
         for (let i = 0; i < projObj.tech.length; i++) {
             const tech = projObj.tech[i];
@@ -99,10 +112,11 @@ export class Projects {
     static #createFeatsList(content, projObj) {
         const feats = document.createElement("p");
         feats.classList.add("list-item-name");
-        feats.textContent = "Key Features:";
+        feats.textContent = "Key Features";
 
         const featsList = document.createElement("ul");
         featsList.classList.add("sub-list");
+        featsList.classList.add("feats-list");
 
         for (let i = 0; i < projObj.feat.length; i++) {
             const feat = projObj.feat[i];
@@ -115,6 +129,18 @@ export class Projects {
 
         content.appendChild(feats);
         content.appendChild(featsList);
+    }
+
+    static #createImage(content, projObj) {
+        const imgContainer = document.createElement("div");
+        imgContainer.classList.add("img-container");
+
+        const img = document.createElement("img");
+        img.src = projObj.imgSrc;
+        img.alt = projObj.imgAlt;
+
+        imgContainer.appendChild(img);
+        content.appendChild(imgContainer);
     }
 
     static #createGitLink(proj, obj) {

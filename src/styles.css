@@ -133,10 +133,6 @@ ul {
 
 /* SKILLS */
 
-#skills-list {
-    justify-content: space-between;
-}
-
 #skills-list > .list-item-card {
     flex: 1 0 30%;
 }
@@ -152,4 +148,39 @@ ul {
     max-width: 50%;
     height: auto;
     margin: auto;
+}
+
+/* PROJECTS */
+
+.project-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+.project-details {
+    flex: 0 1 40%;
+    text-align: start;
+}
+
+.project-details > .techs-list {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 0.5em;
+    column-gap: 2em;
+    padding: 0 1em;
+}
+
+.project-details > .feats-list {
+    list-style: disc;
+    padding: 0 1em;
+}
+
+.project-content > .img-container {
+    flex: 0 1 40%;
+}
+
+.project-content > .img-container > img {
+    max-width: 100%;
 }
