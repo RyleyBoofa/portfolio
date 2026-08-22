@@ -89,8 +89,8 @@ export class Projects {
 
     static #createTechList(content, projObj) {
         const techs = document.createElement("p");
-        techs.classList.add("list-item-name");
-        techs.textContent = "Technologies";
+        techs.classList.add("sub-list-item-name");
+        techs.textContent = "TECHNOLOGIES";
 
         const techsList = document.createElement("ul");
         techsList.classList.add("sub-list");
@@ -100,6 +100,7 @@ export class Projects {
             const tech = projObj.tech[i];
             
             const li = document.createElement("li");
+            li.classList.add("sub-list-item");
             li.textContent = tech;
 
             techsList.appendChild(li);
@@ -111,8 +112,8 @@ export class Projects {
 
     static #createFeatsList(content, projObj) {
         const feats = document.createElement("p");
-        feats.classList.add("list-item-name");
-        feats.textContent = "Key Features";
+        feats.classList.add("sub-list-item-name");
+        feats.textContent = "KEY FEATURES";
 
         const featsList = document.createElement("ul");
         featsList.classList.add("sub-list");
@@ -122,6 +123,7 @@ export class Projects {
             const feat = projObj.feat[i];
             
             const li = document.createElement("li");
+            li.classList.add("sub-list-item");
             li.textContent = feat;
 
             featsList.appendChild(li);
