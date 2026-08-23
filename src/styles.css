@@ -216,6 +216,7 @@ ul {
 
 .project-content > .img-container {
     flex: 0 1 40%;
+    padding: 0;
 }
 
 .project-content > .img-container > img {

@@ -28,7 +28,7 @@ export class Projects {
             ],
             imgSrc: directoryImg,
             imgAlt: "Active Directory PLACEHOLDER image",
-            repo: "https://github.com/ryleyboofa" /* Update once AD repo exists */
+            repo: "https://github.com/ryleyboofa/active-directory-lab"
         }
     ];
 
