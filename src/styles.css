@@ -222,3 +222,55 @@ ul {
 .project-content > .img-container > img {
     max-width: 100%;
 }
+
+/* RESPONSIVE LAYOUT */
+
+@media (max-width: 800px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 2em 5vw;
+    }
+
+    .header > .contact-div {
+        margin-top: 0.5em;
+    }
+
+    .main {
+        margin: 2em 5vw;
+    }
+
+    .list-item-card {
+        flex-basis: 100%;
+    }
+
+    #skills-list > .list-item-card {
+        flex-basis: 40%;
+    }
+
+    .project-content {
+        flex-direction: column;
+        padding: 1em 0;
+        gap: 1em;
+    }
+
+    .project-details,
+    .project-content > .img-container {
+        flex-basis: 100%;
+        width: 100%;
+    }
+
+    .img-container > img {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 500px) {
+    .header > .contact-div > ul {
+        gap: 0.5em;
+    }
+    
+    #skills-list > .list-item-card {
+        flex-basis: 100%;
+    }
+}

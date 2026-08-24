@@ -6,7 +6,14 @@ export class Projects {
     static #projectObjs = [
         {
             name: "proxmox",
-            tech: ["Proxmox VE", "pfSense", "Docker", "VLANs", "Nginx Proxy Manager", "Tailscale"],
+            tech: [
+                "Proxmox VE", 
+                "pfSense", 
+                "Docker", 
+                "VLANs", 
+                "Nginx Proxy Manager", 
+                "Tailscale"
+            ],
             feat: [
                 "Segmented Management, DMZ and Media VLANs",
                 "pfSense inter-VLAN routing and firewalling",
@@ -19,15 +26,24 @@ export class Projects {
         },
         {
             name: "directory",
-            tech: ["Windows Server", "Active Directory", "Windows 11 Domain Clients", "Group Policy"],
+            tech: [
+                "Windows Server 2022", 
+                "Windows 11", 
+                "Active Directory", 
+                "Group Policy", 
+                "PowerShell",
+                "RSAT"
+            ],
             feat: [
-                "Domain User and Group management",
-                "Group Policy Objects (GPOs)",
-                "New user creation Powershell scripting",
-                "Domain account security configurations"
+                "Multi-workstation domain environment",
+                "Organisational Unit (OU) structure",
+                "Departmental users, groups & permissions",
+                "Group Policy configuration & enforcement",
+                "Delegated administrative control",
+                "PowerShell automation scripting"
             ],
             imgSrc: directoryImg,
-            imgAlt: "Active Directory PLACEHOLDER image",
+            imgAlt: "Active Directory Users and Computers screenshot",
             repo: "https://github.com/ryleyboofa/active-directory-lab"
         }
     ];
@@ -154,7 +170,7 @@ export class Projects {
         link.href = obj.repo;
         link.target = "_blank";
         link.rel = "noopener noreferrer";
-        link.textContent = "[ Github Repository ]";
+        link.textContent = "[ GitHub Repository ]";
 
         proj.insertBefore(link, proj.lastElementChild);
     }
