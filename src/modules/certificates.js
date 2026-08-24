@@ -61,6 +61,13 @@ export class Certificates {
         img.src = certObj.imgSrc;
         img.alt = certObj.imgAlt;
 
+        img.addEventListener("load", () => {
+            cert.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+        });
+
         const imgContainer = cert.querySelector(".img-container");
         imgContainer.appendChild(img);
 

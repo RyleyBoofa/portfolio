@@ -101,6 +101,13 @@ export class Projects {
         }
         
         button.textContent = "[ Hide Details ]";
+
+        requestAnimationFrame(() => {
+            proj.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+        });
     }
 
     static #createTechList(content, projObj) {
