@@ -149,7 +149,8 @@ ul {
     margin: 0.5em;
 }
 
-.list-item-button:hover {
+.list-item-button:hover,
+.list-item-button:focus-visible {
     color: var(--color-accent);
     text-shadow: 0 0 1px var(--color-accent);
     transform: translateY(-1px);
