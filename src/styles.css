@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 /* GLOBAL */
 
 *,
@@ -16,6 +18,7 @@
     --color-accent: #00d9ff;
 
     /* Fonts */
+    --font-roboto: "Roboto", system-ui;
     --fs-small: clamp(0.8rem, 0.5rem + 0.5vw, 1.2rem);
     --fs-medium: clamp(1rem, 0.5rem + 0.8vw, 1.5rem);
     --fs-large: clamp(1.5rem, 1rem + 1vw, 2.5rem);
@@ -25,6 +28,7 @@
 body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-roboto);
     min-height: 100vh;
     display: flex;
     flex-direction: column;
